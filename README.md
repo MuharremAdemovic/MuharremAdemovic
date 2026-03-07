@@ -25,11 +25,13 @@
 
 ### 🧩 PDM-ERP Integration Skills
 
-- 🔄 **SolidWorks PDM API** kullanarak veri çekme, dosya yönetimi ve revizyon takibi
-- 🧾 ERP sistemleriyle **otomatik veri senkronizasyonu** ve dosya ilişkilendirme
-- 🔐 Güvenli ve **kimlik doğrulamalı bağlantı yönetimi**
-- 📦 .NET uygulamalarıyla **otomatik iş akışı** (workflow) entegrasyonu
+🔄 Retrieving data, file management, and revision tracking using the SolidWorks PDM API
 
+🧾 Automatic data synchronization and file association with ERP systems
+
+🔐 Secure and authenticated connection management
+
+📦 Workflow integration with .NET applications for automated processes
 ---
 
 ### 📈 GitHub Stats
