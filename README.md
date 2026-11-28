@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Muharrem Ademoğlu</h1>
-<h3 align="center">A passionate Backend Developer from Turkey</h3>
+<h3 align="center">A passionate Fullstack Developer from Turkey</h3>
 
 - 🔭 I’m currently working on **.NET & Angular projects**
 - ⚙️ Specialized in **PDM-ERP Integrations** (SolidWorks PDM, ERP systems)
