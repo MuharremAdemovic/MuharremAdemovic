@@ -3,7 +3,6 @@
 
 - 🔭 I’m currently working on **.NET & Angular projects**
 - ⚙️ Specialized in **PDM-ERP Integrations** (SolidWorks PDM, ERP systems)
-- 🌱 I’m currently learning **Microservices, Docker, and Azure**
 - 💬 Ask me about **.NET, C#, REST APIs, SQL, and system integrations**
 - 📫 Reach me via email: **muharremademoglu@outlook.com**
 - ⚡ Fun fact: I enjoy automating engineering workflows using code
